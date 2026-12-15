@@ -12,12 +12,12 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/getstoryteller/storyteller-sdk-swift-package", exact: "11.10.1")
+        .package(url: "https://github.com/getstoryteller/storyteller-sdk-swift-package", exact: "11.10.1-alpha.1")
     ],
     targets: [
         .binaryTarget(name: "StorytellerVASTIntegration",
-                      url: "https://feeds.usestoryteller.com/sdk-ios/xcframeworks/11.10.1/StorytellerVASTIntegration.zip",
-                      checksum: "7ccfeabf3e23eb52dc4de24019a4458128c507436c2e2fed53997ae5cc21d7fe"),
+                      url: "https://feeds.usestoryteller.com/sdk-ios/xcframeworks/11.10.1-alpha.1/StorytellerVASTIntegration.zip",
+                      checksum: "b46482fa9feee255c2c46c97d8c428265c1981bbef9263e8fda31b5e919e604a"),
         .target(
             name: "StorytellerVASTTarget",
             dependencies: [
